@@ -8,7 +8,7 @@ DEFAULT_QUEUE (default is 'all.q')
 
 ###Frequent Errors
 - Scikit-learn LARS solver gives a missing MKL error: 
-conda install mkl should resolve this issue
+conda install mkl and condo install -f numpy should resolve this issue
 
 
 ###FAQ
